@@ -1,0 +1,126 @@
+:root{
+    --purple: #764ba2;
+    --blue: #667eea;
+    --dark_grey: rgb(44, 44, 44);
+    --light_grey: rgb(226, 226, 226);
+    --grey: rgb(83, 83, 83);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(150deg, var(--blue), var(--purple));
+}
+
+.container{
+    padding: 40px 60px;
+    background-color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 0;
+    border-radius: 20px;
+    box-shadow: 0px 1px 30px rgba(0, 0, 0, 0.507);
+}
+
+#head{
+    font-size: 40px;
+    color: var(--dark_grey);
+    margin-bottom: 20px;
+}
+
+.scores{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 50px;
+    margin-bottom: 20px;
+}
+
+.score{
+    background-color: var(--light_grey);
+    padding: 15px 25px;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    border: 0;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.person{
+    font-size: 25px;
+    color: var(--dark_grey);
+}
+
+.score{
+    font-size: 40px;
+    color: var(--blue);
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+.btn{
+    padding: 30px;
+    font-size: 50px;
+    border: 0;
+    border-radius: 20px;
+    background-color: var(--blue);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.356);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover{
+    transform: translateY(-15px);
+    background-color: var(--purple);
+}
+
+.results{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.result{
+    color: var(--blue);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.answers{
+    color: var(--dark_grey);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.reset{
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border: 0;
+    border-radius: 10px;
+    background-color: var(--purple);
+    box-shadow: 0 1px 10px  black;
+    transition: all 0.3s ease-in-out;
+}
+
+.reset:hover{
+    background-color: var(--blue);
+    transform: scale(1.05);
+}
